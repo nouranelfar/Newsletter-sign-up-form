@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="description" content="Newsletter sign-up form">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+<body>
+  <!-- Sign-up form end -->
+
+  <!-- Success message start -->
+<!--
+  Thanks for subscribing!
+
+  A confirmation email has been sent to ash@loremcompany.com. 
+  Please open it and click the button inside to confirm your subscription.
+
+  Dismiss message
+-->
+  <!-- Success message end -->
+  
+  <main>
+    <div class="container">
+      <picture>
+        <source
+          media="(min-width: 66em)"
+          srcset="./assets/images/illustration-sign-up-desktop.svg"
+        >
+        <source
+          media="(min-width: 44em)"
+          srcset="./assets/images/illustration-sign-up-tablet.svg"
+        >
+        <img class="img1"
+          src="./assets/images/illustration-sign-up-mobile.svg"
+          alt="sign up image"
+        >
+      </picture>
+
+      <div class="detailsContainer">
+        <h1>Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul>
+          <li>
+            <img src="./assets/images/icon-list.svg" width="21" height="21" alt="list icon">
+            <span>Product discovery and building what matters</span>
+          </li>
+          <li>
+            <img src="./assets/images/icon-list.svg" width="21" height="21" alt="list icon">
+            <span>Measuring to ensure updates are a success</span>
+          </li>
+          <li>
+            <img src="./assets/images/icon-list.svg" width="21" height="21" alt="list icon">
+            <span>And much more!</span>
+          </li>
+        </ul>
+
+        <form class="form" action="#" method="post" novalidate>
+          <div class="inputContainer">
+            <div>
+              <label for="userEmail">Email address</label>
+              <span aria-live="polite" class="error"></span>
+            </div>
+            <input type="text" id="userEmail" name="user email" placeholder="email@company.com">
+          </div>
+          <button type="submit">Subscribe to monthly newsletter</button>
+        </form>
+
+      </div>
+
+    </div>
+
+    <div class="successContainer">
+        <div class="details">
+            <img src="./assets/images/icon-success.svg" alt="success icon">
+        <h1>Thanks for subscribing!</h1>
+        <p>A confirmation email has been sent to <span>ash@loremcompany.com</span>. 
+            Please open it and click the button inside to confirm your subscription.</p>
+        </div>
+
+        <button type="submit">Dismiss message</button>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

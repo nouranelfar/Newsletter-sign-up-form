@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Red: hsl(4, 100%, 67%);
+  --Blue-800: hsl(234, 29%, 20%);
+  --Blue-700: hsl(235, 18%, 26%);
+  --Grey: hsl(0, 0%,58%);
+  --White: hsl(0, 0%, 100%);
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./assets/fonts/Roboto-Regular.ttf");
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("./assets/fonts/Roboto-Bold.ttf");
+  font-style: normal;
+  font-weight: 700;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  color: var(--Blue-800);
+  font-weight: 400;
+  background-color: var(--White);
+  min-height: 100vh;
+}
+
+main {
+  height: 100vh;
+}
+
+.container .img1 {
+  width: 100%;
+  display: block;
+}
+.container .detailsContainer {
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4em;
+}
+.container .detailsContainer ul li {
+  display: flex;
+  justify-content: start;
+  list-style-type: none;
+  margin-bottom: 1em;
+}
+.container .detailsContainer ul li span {
+  margin-inline-start: 1em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+form .inputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+form .inputContainer div {
+  display: flex;
+  justify-content: space-between;
+}
+form .inputContainer div span {
+  color: var(--Red);
+}
+form .inputContainer div label {
+  font-weight: 700;
+}
+form .inputContainer input {
+  padding: 1.4em;
+  border-radius: 0.5em;
+  border: none;
+  border: 0.1em solid var(--Grey);
+  color: var(--Blue-800);
+}
+form .inputContainer input::-moz-placeholder {
+  color: var(--Grey);
+}
+form .inputContainer input::placeholder {
+  color: var(--Grey);
+}
+form .inputContainer input:focus-visible {
+  outline-color: var(--Blue-800);
+}
+
+button {
+  background-color: var(--Blue-800);
+  text-align: center;
+  padding: 1.4em;
+  border-radius: 0.5em;
+  border: transparent;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--White);
+}
+button:hover {
+  box-shadow: 0 0.5em 1.5em hsla(4, 100%, 67%, 0.35);
+  background: linear-gradient(to right, hsl(340, 85%, 69%), var(--Red));
+}
+
+.successContainer {
+  margin: auto;
+  background-color: var(--White);
+  display: none;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 8em 2em 2em 2em;
+  height: 100%;
+}
+.successContainer .details {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.successContainer .details img {
+  width: 4em;
+  height: 4em;
+}
+.successContainer .details p {
+  line-height: 1.4;
+}
+.successContainer .details p span {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+@media (min-width: 66em) {
+  body {
+    background-color: var(--Blue-700);
+  }
+  main {
+    display: flex;
+    min-height: 100vh;
+  }
+  .container {
+    border-radius: 1em;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    overflow: hidden;
+    margin: auto;
+    background-color: var(--White);
+  }
+  .container .img1 {
+    width: 91%;
+    margin: 1em;
+    border-radius: 0.6em;
+  }
+  .container .detailsContainer {
+    width: 60%;
+    padding: 3em 2.6em;
+  }
+  .successContainer {
+    width: 26em;
+    height: 25em;
+    border-radius: 1.5em;
+    padding: 2.5em;
+  }
+  .successContainer .details img {
+    width: 3em;
+    height: 3em;
+  }
+  .successContainer .details p {
+    line-height: 1.2;
+  }
+  .successContainer a {
+    padding: 1em;
+    margin-top: 2em;
+  }
+}/*# sourceMappingURL=style.css.map */
