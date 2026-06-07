@@ -92,6 +92,11 @@ form .inputContainer input::placeholder {
 form .inputContainer input:focus-visible {
   outline-color: var(--Blue-800);
 }
+form .inputContainer .active {
+  background-color: hsla(4, 100%, 67%, 0.1);
+  border-color: var(--Red);
+  color: var(--Red);
+}
 
 button {
   background-color: var(--Blue-800);
